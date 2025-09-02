@@ -1,0 +1,12 @@
+﻿company_profile_id,company_name,slug,industry_code,visible_flag,countryid,created_by,company_id,company_status,created_at,valid_from,valid_to
+456,Test AG,testag,233,1,12,405494,1249017,active,28-12-2024,28-12-2024,02-01-2025
+456,Test AG,testag,236,1,12,405494,1249017,active,28-12-2024,03-01-2025,31-12-9999
+455,Prime SE,primese1,,1,12,548478,916400,draft,29-12-2024,29-12-2024,29-12-2024
+455,Prime SE,primese1,,1,12,548478,916400,active,29-12-2024,30-12-2024,06-04-2025
+455,Prime SE,primese,,1,12,548478,916400,active,29-12-2024,07-04-2025,31-12-9999
+444,Muller KG,mueller_kg4,1234,0,,405494,889825,active,28-09-2023,01-10-2023,25-12-2023
+444,Muller KG,mueller_kg4,1234,1,,405494,889825,active,26-12-2023,26-12-2023,31-12-9999
+123,ABC GmbH,abcgmbh,4378,1,11,548478,1069684,active,27-09-2024,27-09-2024,22-10-2024
+123,ABC GmbH,abcgmbh,4379,0,11,548478,1069684,active,27-09-2024,23-10-2024,23-10-2024
+123,ABC GmbH,abcgmbh,4379,1,11,548478,1069684,active,27-09-2024,24-10-2024,31-12-9999
+777,DEF GmbH,defgmbh,Monckebergstra�e 13,1,11,548478,1957611,active,19-09-2024,19-09-2024,31-12-9999

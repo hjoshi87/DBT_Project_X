@@ -1,0 +1,11 @@
+
+version: 2
+
+sources:
+  - name: public
+    schema: public
+    tables:
+      - name: job_orders
+      - name: job_postings
+      - name: job_posting_clicks
+      - name: company_profiles

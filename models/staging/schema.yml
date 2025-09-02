@@ -1,0 +1,36 @@
+
+version: 2
+
+models:
+  - name: stg_job_orders
+    columns:
+      - name: order_id
+        tests: [not_null, unique]
+  - name: stg_job_postings
+    columns:
+      - name: job_posting_id
+        tests: [not_null, unique]
+  - name: stg_job_posting_clicks
+    columns:
+      - name: job_posting_id
+        tests: [not_null]
+  - name: dim_date
+    columns:
+      - name: date_day
+        tests: [not_null, unique]
+  - name: dim_job_posting
+    columns:
+      - name: job_posting_id
+        tests: [not_null, unique]
+  - name: fact_posting_clicks_daily
+    columns:
+      - name: job_posting_id
+        tests: [not_null]
+      - name: date_day
+        tests: [not_null]
+  - name: fact_postings_daily
+    columns:
+      - name: job_posting_id
+        tests: [not_null]
+      - name: is_active
+        tests: [not_null]
